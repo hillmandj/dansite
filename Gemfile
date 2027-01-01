@@ -13,14 +13,14 @@ gem "devise", "~> 5.0"
 # Views are written in Haml
 
 # Blog posts are written in Textile
-gem "commonmarker", "~> 2.10"
+gem "commonmarker", "~> 3.1"
 
 # Blog image uploads go to the dansite-assets S3 bucket
-gem "aws-sdk-s3", "~> 1.238", require: false
+gem "aws-sdk-s3", "~> 1.251", require: false
 gem "marcel", "~> 1.0" # detects image types from file contents
 
 # Frontend: React pages rendered through Inertia, bundled by Vite
-gem "inertia_rails", "~> 3.23"
+gem "inertia_rails", "~> 3.24"
 gem "vite_rails", "~> 3.11"
 
 # Windows does not include zoneinfo files, so bundle the tzinfo-data gem
@@ -48,7 +48,7 @@ group :development, :test do
   # Omakase Ruby styling [https://github.com/rails/rubocop-rails-omakase/]
   gem "rubocop-rails-omakase", require: false
 
-  gem "rspec-rails", "~> 8.0"
+  gem "rspec-rails", "~> 8.1"
   gem "factory_bot_rails", "~> 6.5"
 end
 
